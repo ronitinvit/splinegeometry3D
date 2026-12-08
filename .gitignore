@@ -1,0 +1,17 @@
+build/
+out/
+.vs/
+*.user
+*.suo
+*.sln
+*.vcxproj*
+cmake-build-*/
+.cache/
+imgui.ini
+screenshots/test_*.png
+
+# Local files
+/Assignment.png
+/Assignment Points.txt
+INTERVIEW_PREPARATION.md
+*.zip
